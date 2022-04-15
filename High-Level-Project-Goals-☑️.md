@@ -1,6 +1,6 @@
 These are are conceptual goals [Both Short and Long Term] for the warp code project.
 
-**Warp will**
+**Warpcode will**
 
 * Remove the need for boilerplate and fast-track starting a new project.
 * Provide a visual 'drag and drop' application builder with powerful design capabilities akin to Figma whilst being idiomatic and accessible to developers of varying skill levels.
