@@ -13,6 +13,6 @@ These are are conceptual goals [Both Short and Long Term] for the warp code proj
 * Be as open and non-proprietary as possible, support open standards and remain open at it's core.
 * Be as un-opinionated  as it possibly can be.
 * Have support for write, deploy and integration of backend service layer logic via the edge (Cloudflare workers, Netlify functions, Lambda's etc).
-* Treat webassembly via Rust and Go as a first class citizens. 
+* Treat webassembly via Rust and Go as first class citizens. 
 * Down the road target true native applications through translation.
 * More to come...
